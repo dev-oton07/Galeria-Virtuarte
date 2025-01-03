@@ -1,0 +1,58 @@
+body {
+    font-size: 20px;
+    text-align: center;
+}
+#cabecalho {
+    background-color: #97C9FC;
+}
+
+#coluna{
+    background-color: #CCFFFF;
+    text-align: center;
+}
+
+table, td, th{
+    border: 2px solid black;
+    border-collapse: collapse;
+}
+
+
+.fundoDaObra:nth-child(odd){
+    background-color:#FFFF99;
+  }
+
+.alinhamentoCentralizacaoDoAno{
+    background-color: #CCFFFF;
+    text-align: center;
+}
+
+.centralizaçaoDoAno {
+    text-align: right;
+}
+
+#alinhamentoCorDoValor{
+    background-color: #99CCFF;
+    text-align: center;
+}
+
+#alinhamentoDoValor{
+    text-align: right;
+}
+
+.alinhaObra{
+    text-align: right;
+}
+
+.img {
+    margin: auto;
+    width: auto;
+    height: 150px;
+}
+
+table{
+    margin: auto;
+}
+
+td{
+    padding: 10px;
+}
