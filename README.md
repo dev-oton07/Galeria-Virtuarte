@@ -4,7 +4,7 @@
   * **Davi Oton**
 
 ## 📝 Descrição
-  O programa permite a inclusão, listagem e a exibição das obras no navegador, de diversas obras de arte, além de exibir um triângulo de Pascal. <br> As descrições das obras são lidas a partir de arquivos de texto, podendo adicionar mais obras ao arquivo texto, listar as obras já adicionadas ou exibi-las no navegador. <br> Além disso, o programa <br> oferece funcionalidade de exibir um triângulo de Pascal do tamanho que o usuário desejar. Este projeto foi desenvolvido no contexto da <br> disciplina Técnicas de Programação, utilizando a linguagem Python.
+  O programa permite a inclusão, listagem e a exibição das obras no navegador, de diversas obras de arte, além de exibir um triângulo de Pascal. <br> As descrições das obras são lidas a partir de arquivos de texto, podendo adicionar mais obras ao arquivo texto, listar as obras já adicionadas ou exibi-las no navegador. <br> Além disso, o programa oferece funcionalidade de exibir um triângulo de Pascal do tamanho que o usuário desejar. <br>Este projeto foi desenvolvido no contexto da disciplina Técnicas de Programação, utilizando a linguagem Python.
   
 ## 🧭 Funcionalidades
   * **Leitura de Arquivo:** Lê descrições das obras a partir de um arquivo de texto e as armazena no programa
