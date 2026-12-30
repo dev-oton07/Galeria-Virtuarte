@@ -1,3 +1,2 @@
 20098 Bucolico       Colheira de Uva IV  Jerci Maccari       500.0          https://static.wixstatic.com/media/882f2f_872a0c022e1a49ea820f00824e89fbcd~mv2.jpg/v1/fill/w_640,h_416,al_t,q_80,usm_0.66_1.00_0.01,enc_auto/882f2f_872a0c022e1a49ea820f00824e89fbcd~mv2.jpg                                                                        
-192811Modernista     Abaporu             Tarsila do Amaral   40000000.0     \imagens\abaporu.jpg                                                                                
-123910salmao         salmao grelhado     salmao silv         123090.0       \imagens\url                                                                                        
+192811Modernista     Abaporu             Tarsila do Amaral   40000000.0                                                                                                         

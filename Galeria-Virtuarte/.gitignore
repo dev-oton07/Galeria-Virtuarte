@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Ambientes virtuais
+.venv/
+venv/
+
+# Gerado pelo programa (opção 3 do menu)
+obras.html
+
+# Editores
+.vscode/
+.idea/
